@@ -1,0 +1,23 @@
+• ¿Qué pasa si lees una let antes de declararla?
+    Si intentamos acceder a la variable antes de su declaración, obtendremos un ReferenceError, aunque la variable
+    ya esté "reservada" en memoria.
+
+• ¿Puedes cambiar el contenido de un objeto guardado en una const?
+    Si se puede modificar el contenido, lo que no se puede hacer es reasignar la referencia aun objeto nuevo.
+
+• ¿Por qué var imprime 3,3,3 en el ejemplo del for?
+    Porque var tiene ámbito de función, no de bloque.
+    En el bucle, solo existe una misma variable (i) que se comparte en todas las iteraciones.
+    Cuando el setTimeout se ejecuta, el bucle ya terminó y por eso i = 3.
+
+• ¿Qué ventaja da as const en TypeScript?
+    Hace que un valor sea literal e inmutable.
+    Evita modificaciones accidentales.
+    Permite tipos literales.
+    Útil en enums, configuraciones, constantes.
+
+• ¿En qué casos elegirías let sobre const?
+    Cuando se sepa que el valor cambiará más adelante y si se necesita una variable de control en un bucle.
+    Si no, siempre usar const por defecto por seguridad y evitar errores.
+
+    
